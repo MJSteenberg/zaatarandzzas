@@ -20,14 +20,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="profile" href="https://gmpg.org/xfn/11">
-	<link rel="preload" href="hero.png" as="image" fetchpriority="high" type="image/png">
+	<link rel="preload" href="hero-athlone-v2.jpg" as="image" fetchpriority="high" type="image/jpeg">
 	<link rel="icon" href="favi.ico" type="image/x-icon" sizes="any">
 
 	<!-- Open Graph -->
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="Za'atar & Zza's Athlone">
-	<meta property="og:title" content="Za'atar & Zza's Athlone — Restaurant in Cape Town">
-	<meta property="og:description" content="Proudly Halaal restaurant in Athlone, Cape Town — wood‑fired pizza, kebabs, pasta, gelato, mocktails and more.">
+	<meta property="og:title" content="Za'atar & Zza's Athlone — Halaal Takeaway in Cape Town">
+	<meta property="og:description" content="Proudly Halaal takeaway in Athlone, Cape Town — wood-fired pizzas, burgers, subs, pastas, grills and more.">
 	<meta property="og:url" content="https://zzas.co.za/">
 	<!-- <meta property="og:image" content="https://zzas.co.za/og-image.jpg"> -->
 	<meta property="og:image:width" content="1200">
@@ -35,8 +35,8 @@
 
 		<!-- Twitter -->
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="Za'atar & Zza's Athlone — Restaurant in Cape Town">
-	<meta name="twitter:description" content="Proudly Halaal restaurant in Athlone, Cape Town — wood‑fired pizza, kebabs, pasta, gelato, mocktails and more.">
+	<meta name="twitter:title" content="Za'atar & Zza's Athlone — Halaal Takeaway in Cape Town">
+	<meta name="twitter:description" content="Proudly Halaal takeaway in Athlone, Cape Town — wood-fired pizzas, burgers, subs, pastas, grills and more.">
 	<!-- <meta name="twitter:image" content="https://zzas.co.za/og-image.jpg"> -->
 
 
@@ -205,7 +205,13 @@ var FOOBOX = window.FOOBOX = {
     display: flex;
     align-items: center;
     margin-top: 196px;
-    margin-left: 328px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* keep white menu text readable over the hero photo */
+.header-bottom .main-navigation .nav-menu > li > a {
+    text-shadow: 0 1px 2px rgba(0,0,0,.7), 0 0 10px rgba(0,0,0,.45);
 }
 
 .main-navigation a:hover, .main-navigation a.focus {
@@ -651,8 +657,8 @@ if (!window.fbq || !window.fbq.loaded) {
 									                    <div class="header-center-items header-items  has-logo">
 						<div class="site-branding">
     <a href="index.html" class="logo ">
-            <img src="header-logo.png" alt="Za'atar & Zza's" class="logo-dark logo-image">
-                                            <img src="header-logo.png" alt="Za'atar & Zza's" class="logo-light logo-image">
+            <img src="logo-athlone.png" alt="Za'atar & Zza's" class="logo-dark logo-image">
+                                            <img src="logo-athlone.png" alt="Za'atar & Zza's" class="logo-light logo-image">
                         </a>
 
         <p class="site-title">
@@ -675,8 +681,6 @@ if (!window.fbq || !window.fbq.loaded) {
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11839"><a href="#menu">Menus</a></li>
 <!-- <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12014"><a href="#order">Orders</a></li> -->
 <!-- <li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-12126 active"><a href="#merch">Merchandise</a></li> -->
-<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-zzas-bookings"><a href="#reservations">Bookings</a></li>
-<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11844"><a href="#gift">Gift Vouchers</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11845"><a href="#contact">Contact</a></li>
 </ul></nav>
                     </div>
@@ -691,8 +695,8 @@ if (!window.fbq || !window.fbq.loaded) {
 		<span class="razzi-svg-icon "><svg aria-hidden="true" role="img" focusable="false" width="24" height="18" viewBox="0 0 24 18" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M24 0H0V2.10674H24V0Z"></path><path d="M24 7.88215H0V9.98889H24V7.88215Z"></path><path d="M24 15.8925H0V18H24V15.8925Z"></path></svg></span>	</a>
 </div>					<div class="site-branding">
     <a href="index.html" class="logo ">
-            <img src="header-logo.png" alt="Za'atar & Zza's" class="logo-dark logo-image">
-                                            <img src="header-logo.png" alt="Za'atar & Zza's" class="logo-light logo-image">
+            <img src="logo-athlone.png" alt="Za'atar & Zza's" class="logo-dark logo-image">
+                                            <img src="logo-athlone.png" alt="Za'atar & Zza's" class="logo-light logo-image">
                         </a>
 
         <p class="site-title">
@@ -712,7 +716,7 @@ if (!window.fbq || !window.fbq.loaded) {
 						<div class="elementor-element elementor-element-4b2ccb6 elementor-widget elementor-widget-video" data-id="4b2ccb6" data-element_type="widget" data-settings="{&quot;video_type&quot;:&quot;hosted&quot;,&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="video.default">
 				<div class="elementor-widget-container">
 							<div class="e-hosted-video elementor-wrapper elementor-open-inline">
-					<img src="hero.png" alt="Hero" fetchpriority="high" style="width:100%;height:auto;display:block;">
+					<img src="hero-athlone-v2.jpg" alt="Wood-fired pizza from Za'atar &amp; Zza's" fetchpriority="high" style="width:100%;height:auto;display:block;">
 				</div>
 						</div>
 				</div>
@@ -726,11 +730,11 @@ if (!window.fbq || !window.fbq.loaded) {
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-67e2d93 elementor-widget elementor-widget-razzi-heading" data-id="67e2d93" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="razzi-heading.default">
 				<div class="elementor-widget-container">
-					<div class="razzi-heading-wrapper"><h2 class="razzi-heading-title">A Place to Gather, A View to Remember</h2></div>				</div>
+					<div class="razzi-heading-wrapper"><h2 class="razzi-heading-title">Bold Flavours. Proudly Halaal. Made to Go.</h2></div>				</div>
 				</div>
 				<div class="elementor-element elementor-element-ee6c511 elementor-widget elementor-widget-text-editor" data-id="ee6c511" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
-									<p></p><p>At Za'atar & Zza's, we believe food tastes best when it brings people together. That's why we've created a space that feels relaxed, friendly, and full of Cape Town charm. Whether you're enjoying a family meal, catching up with friends, or planning a cosy date night, you'll feel right at home here. Choose a table indoors for a comfortable, inviting atmosphere, or sit outside and soak up uninterrupted views of Lion's Head and Table Mountain – the perfect backdrop to any meal.</p><p>Our menu is designed with something for everyone. From wood-fired pizzas and smoky kebabs to creamy pastas, fresh salads, and indulgent desserts like Kunafe, Tiramisu, and authentic Italian gelato, every dish is made with care and flavour. Families will love our dedicated kids' menu, while adults can enjoy colourful mocktails, smoothies, milkshakes, or a perfectly brewed coffee. Proudly Halaal-certified, Za'atar & Zza's is all about inclusive dining – a place where quality, variety, and flavour come together.</p>								</div>
+									<p>At Za'atar &amp; Zza's, we bring you bold flavours, quality ingredients, and delicious food made to enjoy wherever you are. From authentic wood-fired oven pizzas to so much more, our takeaway menu has something for everyone.</p><p>Proudly Halaal-certified, we're all about great taste, quality, and convenience. Whether it's a quick lunch or a family feast at home, Za'atar &amp; Zza's has you covered!</p>								</div>
 				</div>
 					</div>
 		</div>
@@ -738,7 +742,7 @@ if (!window.fbq || !window.fbq.loaded) {
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-12c214a elementor-widget elementor-widget-image" data-id="12c214a" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img fetchpriority="high" decoding="async" width="2560" height="1600" src="1 (1).png" class="attachment-full size-full wp-image-11959" alt="" srcset="" sizes="(max-width: 2560px) 100vw, 2560px">															</div>
+															<img fetchpriority="high" decoding="async" width="1350" height="1080" src="about-lasagne.jpg" class="attachment-full size-full wp-image-11959" alt="" srcset="" sizes="(max-width: 2560px) 100vw, 2560px">															</div>
 				</div>
 					</div>
 		</div>
@@ -750,7 +754,7 @@ if (!window.fbq || !window.fbq.loaded) {
 				<div class="elementor-widget-wrap elementor-element-populated">
 							<div class="elementor-element elementor-element-ad5c9a1 razzi--h-position-left razzi--v-position-middle elementor-widget elementor-widget-razzi-banner" data-id="ad5c9a1" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="razzi-banner.default">
 					<div class="elementor-widget-container">
-						<div class="razzi-banner"> <div class="razzi-banner__featured-image" style="background-image: url('2 (1).png'); background-size: cover; background-position: top;"></div><div class="razzi-banner-content"><div class="razzi-banner-content-inner"><h4 class="razzi-banner-content__title">Food Menu</h4><div class="razzi-banner-button-group"><a href="menu/index.html" target="_blank" class="razzi-banner-content__button razzi-button button-normal">View Menu<span class="razzi-svg-icon razzi-icon"><svg aria-hidden="true" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="0" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></a></div></div></div><a href="menu/index.html" target="_blank" class="razzi-banner-content__button-link"></a></div>				</div>
+						<div class="razzi-banner"> <div class="razzi-banner__featured-image" style="background-image: url('menu-banner-ribs.jpg'); background-size: cover; background-position: center;"></div><div class="razzi-banner-content"><div class="razzi-banner-content-inner"><h4 class="razzi-banner-content__title">Food Menu</h4><div class="razzi-banner-button-group"><a href="menu/index.html" target="_blank" class="razzi-banner-content__button razzi-button button-normal">View Menu<span class="razzi-svg-icon razzi-icon"><svg aria-hidden="true" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="0" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></a></div></div></div><a href="menu/index.html" target="_blank" class="razzi-banner-content__button-link"></a></div>				</div>
 				</div>
 					</div>
 		</div>
@@ -796,7 +800,7 @@ if (!window.fbq || !window.fbq.loaded) {
             <div style="background: rgba(0,0,0,0.85)" class="sbi_link ">
                 <div class="sbi_hover_top">
 				    				                            <p class="sbi_hover_caption_wrap">
-                            <span class="sbi_caption">Peppernero<br><br>Pepperoni, peppadew, feta, sweet chilli sauce</span><span>...</span>
+                            <span class="sbi_caption">Pepperoni<br><br>Beef pepperoni on top of mozzarella cheese and herbs</span><span>...</span>
                         </p>
 				                    </div>
 			                    <div class="sbi_hover_bottom">
@@ -813,7 +817,7 @@ Imagine an unforgettable combo of baby spinach and sesame dressing. Going green 
             </div>
 
             <a class="sbi_photo sbi_imgLiquid_bgSize sbi_imgLiquid_ready" href="#" target="_blank" rel="nofollow noopener" data-full-res="1.png" data-img-src-set="{}" style="height: 186px; background-image: url('1.png'); background-size: cover; background-position: center center; background-repeat: no-repeat; padding-bottom: 0px;">
-                <img decoding="async" src="1.png" alt="Instagram image 1"
+                <img decoding="async" src="1.png" alt="Pepperoni pizza"
 
 Keep up the good work this week with fresh, nutritious and healthy dishes - like this delicious and extremely nourishing Asian Spinach Goma-ae.
 
@@ -839,7 +843,7 @@ Imagine an unforgettable combo of baby spinach and sesame dressing. Going green 
             <div style="background: rgba(0,0,0,0.85)" class="sbi_link ">
                 <div class="sbi_hover_top">
 				    				                            <p class="sbi_hover_caption_wrap">
-                            <span class="sbi_caption">Golden Cauliflower & Cranberry
+                            <span class="sbi_caption">12 Winglets<br><br>A full portion of winglets, grilled or fried, with a side of chips or coleslaw
 								<br><br>Speckled with green beans & sunflower seeds</span><span>...</span>
                         </p>
 				                    </div>
@@ -856,8 +860,8 @@ Is this a favourite of yours? Let us know in the comments ⬇️<br>
 				                    </a>
             </div>
 
-            <a class="sbi_photo sbi_imgLiquid_bgSize sbi_imgLiquid_ready" href="#" target="_blank" rel="nofollow noopener" data-full-res="2.png" data-img-src-set="{}" style="height: 186px; background-image: url('2.png'); background-size: cover; background-position: center center; background-repeat: no-repeat; padding-bottom: 0px;">
-                <img decoding="async" src="2.png" alt="Instagram image 2"
+            <a class="sbi_photo sbi_imgLiquid_bgSize sbi_imgLiquid_ready" href="#" target="_blank" rel="nofollow noopener" data-full-res="pick-wings.jpg" data-img-src-set="{}" style="height: 186px; background-image: url('pick-wings.jpg'); background-size: cover; background-position: center center; background-repeat: no-repeat; padding-bottom: 0px;">
+                <img decoding="async" src="pick-wings.jpg" alt="12 Winglets"
 
 Though this tempura Panko prawn starter can be shared, we can guarantee that you won't want to! One bite of this crispy prawn, dipped into either our sweet chilli or black bean sauce, and you'll forget about everyone else - it's just you and the prawns!
 
@@ -883,7 +887,7 @@ Is this a favourite of yours? Let us know in the comments ⬇️
             <div style="background: rgba(0,0,0,0.85)" class="sbi_link ">
                 <div class="sbi_hover_top">
 				    				                            <p class="sbi_hover_caption_wrap">
-                            <span class="sbi_caption">Brownie<br><br>A rich, fudgy chocolate brownie drizzled with chocolate sauce and served with a scoop of vanilla ice cream</span><span>...</span>
+                            <span class="sbi_caption">Mac &amp; Cheese<br><br>Three cheeses and macaroni, baked in our wood-fired oven</span><span>...</span>
                         </p>
 				                    </div>
 			                    <div class="sbi_hover_bottom">
@@ -903,8 +907,8 @@ zzas.co.za<br>
 				                    </a>
             </div>
 
-            <a class="sbi_photo sbi_imgLiquid_bgSize sbi_imgLiquid_ready" href="#" target="_blank" rel="nofollow noopener" data-full-res="brownie-final.jpeg" data-img-src-set="{}" style="height: 186px; background-image: url('brownie-final.jpeg'); background-size: cover; background-position: center center; background-repeat: no-repeat; padding-bottom: 0px;">
-                <img decoding="async" src="brownie-final.jpeg" alt="Brownie"
+            <a class="sbi_photo sbi_imgLiquid_bgSize sbi_imgLiquid_ready" href="#" target="_blank" rel="nofollow noopener" data-full-res="pick-mac-cheese.jpg" data-img-src-set="{}" style="height: 186px; background-image: url('pick-mac-cheese.jpg'); background-size: cover; background-position: center center; background-repeat: no-repeat; padding-bottom: 0px;">
+                <img decoding="async" src="pick-mac-cheese.jpg" alt="Mac and Cheese"
 
 Cape Townians will know that there is nothing more satisfying than sitting down to a fresh platter of sushi. 
 
@@ -934,7 +938,7 @@ zzas.co.za
             <div style="background: rgba(0,0,0,0.85)" class="sbi_link ">
                 <div class="sbi_hover_top">
 				    				                            <p class="sbi_hover_caption_wrap">
-                            <span class="sbi_caption">Harissa Steak Sub<br><br>Steak, onions, chips & cheese</span><span>...</span>
+                            <span class="sbi_caption">Grilled Chicken &amp; Avo Burger<br><br>Flame-grilled chicken fillet, fresh avo, mayo, lettuce, tomato and red onions, served with chips</span><span>...</span>
                         </p>
 				                    </div>
 			                    <div class="sbi_hover_bottom">
@@ -952,8 +956,8 @@ zzas.co.za<br>
 				                    </a>
             </div>
 
-            <a class="sbi_photo sbi_imgLiquid_bgSize sbi_imgLiquid_ready" href="#" target="_blank" rel="nofollow noopener" data-full-res="4.png" data-img-src-set="{}" style="height: 186px; background-image: url('4.png'); background-size: cover; background-position: center center; background-repeat: no-repeat; padding-bottom: 0px;">
-                <img decoding="async" src="4.png" alt="Instagram image 4"
+            <a class="sbi_photo sbi_imgLiquid_bgSize sbi_imgLiquid_ready" href="#" target="_blank" rel="nofollow noopener" data-full-res="pick-burger.jpg" data-img-src-set="{}" style="height: 186px; background-image: url('pick-burger.jpg'); background-size: cover; background-position: center center; background-repeat: no-repeat; padding-bottom: 0px;">
+                <img decoding="async" src="pick-burger.jpg" alt="Grilled Chicken and Avo Burger"
 
 Bursting full of colourful, healthy ingredients, our poké are packed with disease-preventing and anti-ageing fruits and veggies. A delicious combination that is made to your specifications.
 
@@ -1086,7 +1090,7 @@ zzas.co.za
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-22fce83 elementor-widget elementor-widget-text-editor" data-id="22fce83" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
-									<p style="text-align: center;">Collection: Simply send us a message on <a href="https://wa.me/+27610629934"><b style="color:#222;">WhatsApp</b>  by using this <u>link</u></a> and we'll confirm your collection time.</p>								</div>
+									<p style="text-align: center;">Collection: Simply send us a message on <a href="https://wa.me/27832836551"><b style="color:#222;">WhatsApp</b>  by using this <u>link</u></a> and we'll confirm your collection time.</p>								</div>
 				</div>
 					</div>
 		</div>
@@ -1329,180 +1333,6 @@ zzas.co.za
 		</div>
 					</div>
 		</section> -->
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-5f91e0f elementor-section-boxed elementor-section-height-default elementor-section-height-default elementskit-parallax-multi-container" data-id="5f91e0f" data-element_type="section" data-settings="{&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b78c8b3" data-id="b78c8b3" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-5a93f16 elementor-widget elementor-widget-razzi-heading" data-id="5a93f16" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="razzi-heading.default">
-				<div class="elementor-widget-container">
-					<div class="razzi-heading-wrapper"><h2> Gift Vouchers</h2></div>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-5ee03f6 elementor-section-boxed elementor-section-height-default elementor-section-height-default elementskit-parallax-multi-container" data-id="5ee03f6" data-element_type="section" data-settings="{&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-e6279dc" data-id="e6279dc" data-element_type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-763b5af" data-id="763b5af" data-element_type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-befa07d elementor-section-boxed elementor-section-height-default elementor-section-height-default elementskit-parallax-multi-container" data-id="befa07d" data-element_type="section" data-settings="{&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-98dfc3c" data-id="98dfc3c" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-719c41b elementor-widget elementor-widget-image" data-id="719c41b" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="640" height="400" src="Copy of Za`atar & Zza`s - Baked Alaska17404 - Edited.jpg" class="attachment-large size-large wp-image-11965" alt="" srcset="" sizes="(max-width: 640px) 100vw, 640px">															</div>
-				</div>
-					</div>	
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-81d4bd7" data-id="81d4bd7" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-a042b45 elementor-widget elementor-widget-text-editor" data-id="a042b45" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>To purchase a gift voucher, make a payment of the amount you wish your voucher to be for, to the following bank account.&nbsp;</p>								</div>
-				</div>
-				<div class="elementor-element elementor-element-9eba361 elementor-widget elementor-widget-html" data-id="9eba361" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="html.default">
-				<div class="elementor-widget-container">
-					<style>input[type="checkbox"] {
-	display:none;
-}
-input[type="checkbox"]:checked ~ .modal,
-input[type="checkbox"]:checked ~ .modal-background {
-	display: block;
-}
-.modal-background {
-	width: 100%;
-    height: 100%;
-    background-color: rgba(0,0,0,0.5);
-    position: fixed;
-    top: 0;
-    left: 0;
-    display: none;
-    z-index: 9998;
-}
-.modal {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    margin: auto;
-    display: none;	
-    width: 500px;
-    height: 300px;
-    background-color: #fff;
-    box-sizing: border-box;
-    z-index: 9999;
-}
-.modal > p {
-	padding: 15px;
-    margin: 0;
-}
-.modal-header {
-	background-color: #24374D;
-    border-bottom: 1px solid #dddddd;
-    box-sizing: border-box;
-    height: 50px;
-}
-.modal-header h3 {
-	margin: 0;
-    box-sizing: border-box;
-    padding-left: 15px;
-    line-height: 50px;
-    color: #fff;
-    font-size: 16px;
-    display: inline-block;
-}
-.modal-header label {
-	box-sizing: border-box;
-    border-left: 1px solid #dddddd;
-    float: right;
-    line-height: 50px;
-    padding: 0 15px 0 15px;
-    cursor: pointer;
-}
-.modal-header label:hover img {
-	opacity: 0.6;
-}
-/* below is optional, it is just an example for the blue button */
-.example-label {
-	box-sizing: border-box;
-    display: inline-block;
-    padding: 10px;
-    background-color: #375d91;
-    color: #f9f9f9;
-    font-size: 12px;
-    font-weight: bold;
-    cursor: pointer;
-}
-.example-label:hover {
-	background-color: #3c669f;
-}</style>
-
-
-<input type="checkbox" id="modal">
-<label for="modal" class="example-label">View Our Banking Info</label>
-<label for="modal" class="modal-background"></label>
-<div class="modal">
-	<div class="modal-header">
-		<h3>Banking Infomation</h3>
-        <label for="modal">
-        	<img loading="lazy" decoding="async" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAdVBMVEUAAABNTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU0N3NIOAAAAJnRSTlMAAQIDBAUGBwgRFRYZGiEjQ3l7hYaqtLm8vsDFx87a4uvv8fP1+bbY9ZEAAAB8SURBVBhXXY5LFoJAAMOCIP4VBRXEv5j7H9HFDOizu2TRFljedgCQHeocWHVaAWStXnKyl2oVWI+kd1XLvFV1D7Ng3qrWKYMZ+MdEhk3gbhw59KvlH0eTnf2mgiRwvQ7NW6aqNmncukKhnvo/zzlQ2PR/HgsAJkncH6XwAcr0FUY5BVeFAAAAAElFTkSuQmCC" width="16" height="16" alt="">
-        </label>
-    </div>
-    <p>Acc number: 41-1858-8219<br>
-Acc holder: Hands Of Gold Trade And Invest (Pty) Ltd<br>
-Branch code: ABSA<br>
-Acc type: Current<br>
-Reference: Use your name</p>
-</div>				</div>
-				</div>
-				<div class="elementor-element elementor-element-29f5b57 elementor-widget elementor-widget-text-editor" data-id="29f5b57" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>Please send us the POP via email and use your name as the reference.</p><p><span style="color: var( --e-global-color-text ); font-family: var( --e-global-typography-text-font-family ), Sans-serif; font-weight: var( --e-global-typography-text-font-weight );">Once we have that, we will create the artwork and email it to you. If you have any message or specifications – such as who it is from, please let us know.</span></p>								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-89c791d elementor-section-boxed elementor-section-height-default elementor-section-height-default elementskit-parallax-multi-container" data-id="89c791d" data-element_type="section" data-settings="{&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-f582f0e" data-id="f582f0e" data-element_type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-c68533a" data-id="c68533a" data-element_type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-					</div>
-		</section>
-				<section id="reservations" class="elementor-section elementor-top-section elementor-element elementor-element-fa15a37 elementor-section-height-min-height elementor-section-boxed elementor-section-height-default elementor-section-items-middle elementskit-parallax-multi-container" data-id="fa15a37" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-d780276" data-id="d780276" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-af04a73 elementor-widget elementor-widget-razzi-heading" data-id="af04a73" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="razzi-heading.default">
-				<div class="elementor-widget-container">
-					<div class="razzi-heading-wrapper">
-						<h2 style="color:#bda168;"> Reservations</h2>
-						<p style="color:#fff;">Use the Dineplan link below to book a table with us or Call us on 083 283 6551 to place your Call & Collect order.</p>
-						<div class="reservations-cta">
-							<a class="cta-button" href="https://www.dineplan.com/widgetframe/G62H1ck4?" target="_blank" rel="noopener">Book via Dineplan</a>
-						</div>
-					</div>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
 				<section class="elementor-section elementor-top-section elementor-element elementor-element-be454ae elementor-section-boxed elementor-section-height-default elementor-section-height-default elementskit-parallax-multi-container" data-id="be454ae" data-element_type="section" id="contact" data-settings="{&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}">
 						<div class="elementor-container elementor-column-gap-default">
 					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-dc42197" data-id="dc42197" data-element_type="column">
@@ -1553,7 +1383,7 @@ Reference: Use your name</p>
 				</div>
 				<div class="elementor-element elementor-element-a80a9de elementor-widget elementor-widget-text-editor" data-id="a80a9de" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
-									<p><strong>Za'atar &amp; Zza's Athlone</strong></p><p>Call: 083 283 6551</p><p>Email: <a href="mailto:riverlands@zzas.co.za">riverlands@zzas.co.za</a></p><p><span style="color: var( --e-global-color-text ); font-family: var( --e-global-typography-text-font-family ), Sans-serif; font-weight: var( --e-global-typography-text-font-weight );">Shop 5 Royker Centre, Corner of Klipfontein Road, 4th Avenue, Athlone, Cape Town, 7764</span></p>								</div>
+									<p><strong>Za'atar &amp; Zza's Athlone</strong></p><p>Call: 083 283 6551</p><p>Email: <a href="mailto:Athlone@zzas.co.za">Athlone@zzas.co.za</a></p><p><span style="color: var( --e-global-color-text ); font-family: var( --e-global-typography-text-font-family ), Sans-serif; font-weight: var( --e-global-typography-text-font-weight );">Shop 5 Royker Centre, Corner of Klipfontein Road, 4th Avenue, Athlone, Cape Town, 7764</span></p>								</div>
 				</div>
 				<div class="elementor-element elementor-element-f5c6610 e-grid-align-left elementor-shape-rounded elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="f5c6610" data-element_type="widget" data-settings="{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}" data-widget_type="social-icons.default">
 				<div class="elementor-widget-container">
@@ -1644,8 +1474,8 @@ var sbiajaxurl = "";
                     <div class="mobile-logo">
 											<div class="site-branding">
     <a href="index.html" class="logo ">
-            <img src="header-logo.png" alt="Za'atar & Zza's" class="logo-dark logo-image">
-                                            <img src="header-logo.png" alt="Za'atar & Zza's" class="logo-light logo-image">
+            <img src="logo-athlone.png" alt="Za'atar & Zza's" class="logo-dark logo-image">
+                                            <img src="logo-athlone.png" alt="Za'atar & Zza's" class="logo-light logo-image">
                         </a>
 
         <p class="site-title">
@@ -1661,8 +1491,6 @@ var sbiajaxurl = "";
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11839"><a href="#menu">Menus</a></li>
 <!-- <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12014"><a href="#order">Orders</a></li> -->
 <!-- <li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-12126 active"><a href="#merch">Merchandise</a></li> -->
-<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-zzas-bookings"><a href="#reservations">Bookings</a></li>
-<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11844"><a href="#gift">Gift Vouchers</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11845"><a href="#contact">Contact</a></li>
 </ul>                    </nav>
                     <div class="content-footer">
